@@ -7,6 +7,10 @@ terraform-provider-ice is a Terraform provider for configuring the [Infrastructu
 
 ## Usage
 
+> Note: This guide covers the Terraform frontend only; documentation for the contracts model is available in the [engine documentation](https://github.com/samcole8/infrastructure-contracts-engine).
+
+---
+
 ### Provider
 
 #### Example Usage
@@ -88,6 +92,7 @@ resource "ice_config" "main" {
 
 ###### Required
 
+- `name` (String) Unique identifier for requirement
 - `contract` (String) Boolean expression describing required capabilities.
 
 ---
