@@ -60,10 +60,12 @@ resource "ice_config" "main" {
     name = "system_b"
 
     requirement {
+      name     = "req_a"
       contract = "((cap_a or cap_b) and cap_c)"
     }
 
     requirement {
+      name     = "req_a"
       contract = "cap_b"
     }
   }
