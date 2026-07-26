@@ -7,6 +7,7 @@
 *.dll
 *.so
 *.dylib
+terraform-provider-ice
 
 # Test binary, built with `go test -c`
 *.test
